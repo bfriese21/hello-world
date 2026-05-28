@@ -1,6 +1,6 @@
 # Hello World
 
-A simple Python greeter utillity.
+A simple Python greeter utility.
 
 ## Usage
 
@@ -13,6 +13,6 @@ print(greet())          # Hello, World!
 
 ## Features
 
-- Customiable greeting target
+- Customizable greeting target
 - Returns a formatted string
-- Zero dependancies
+- Zero dependencies
